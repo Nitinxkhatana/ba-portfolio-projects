@@ -1,0 +1,14 @@
+{
+  "name": "TiffinBox Mustard & Blue Brand Theme",
+  "dataColors": [
+    "#1E3A8A",
+    "#D97706",
+    "#059669",
+    "#DC2626",
+    "#2563EB",
+    "#F59E0B"
+  ],
+  "background": "#FFFBEB",
+  "foreground": "#111827",
+  "tableAccent": "#1E3A8A"
+}

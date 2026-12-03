@@ -1,0 +1,13 @@
+agent_id,agent_name,shift,tier,hire_date
+AG01,Aarav Mehta,UK Morning (08:00-16:00),Tier 1,2024-06-10
+AG02,Nitin Kumar,UK Morning (08:00-16:00),Tier 1,2025-01-15
+AG03,Priya Sharma,UK Morning (08:00-16:00),Tier 2,2024-02-01
+AG04,Rohan Verma,UK Morning (08:00-16:00),Tier 1,2024-11-04
+AG05,Sneha Nair,UK Midday (11:00-19:00),Tier 1,2024-08-19
+AG06,Kabir Gill,UK Midday (11:00-19:00),Tier 2,2023-10-12
+AG07,Ananya Joshi,UK Midday (11:00-19:00),Tier 1,2025-02-03
+AG08,Vikram Singh,UK Midday (11:00-19:00),Tier 1,2024-09-23
+AG09,Meera Patel,UK Evening (14:00-22:00),Tier 1,2024-05-14
+AG10,Devansh Kapoor,UK Evening (14:00-22:00),Tier 2,2024-01-08
+AG11,Ishita Bansal,UK Evening (14:00-22:00),Tier 1,2025-03-01
+AG12,Harshita Rao,UK Evening (14:00-22:00),Tier 1,2024-12-01
